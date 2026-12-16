@@ -8,8 +8,7 @@
 - label: About Camp
   children:
     - label: Privacy Policies
-      # Still the Google Doc until the privacy page is brought over.
-      url: https://docs.google.com/document/d/1-J1uFE6Brk-1SF3I9r8aWhIgVPyoO5MDYqX_cqA3GKk/edit?usp=sharing
+      url: /privacy
     - label: About Sessions
       url: /about-sessions
     - label: Camp Activities

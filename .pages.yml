@@ -141,6 +141,12 @@ content:
     path: faq.md
     fields: *page_fields
 
+  - name: privacy
+    label: Privacy Policies page
+    type: file
+    path: privacy.md
+    fields: *page_fields
+
   - name: posts
     label: Blog posts
     type: collection

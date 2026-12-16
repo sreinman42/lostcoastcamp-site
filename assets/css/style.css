@@ -350,3 +350,9 @@ main { padding-bottom: 4rem; }
   font-size: .9rem;
   color: var(--taupe);
 }
+
+/* ---------- Tables inside page text (e.g. Privacy Policies) ---------- */
+.prose table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .95rem; background: var(--white); }
+.prose th, .prose td { border: 1px solid var(--line); padding: .5rem .7rem; text-align: left; vertical-align: top; }
+.prose thead th { background: var(--sand); }
+@media (max-width: 640px) { .prose table { display: block; overflow-x: auto; } }
