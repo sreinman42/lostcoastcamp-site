@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<article class="wrap page{% if page.photos %} page-with-photos{% endif %}">
+  {%- if page.heading %}
+  <h1 class="page-title">{{ page.heading }}</h1>
+  {%- endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+  {%- if page.photos %}
+  <div class="photo-grid">
+    {%- for p in page.photos %}
+    <img src="{% include img-src.html src=p.src w=800 %}" alt="{{ p.alt }}" loading="lazy">
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</article>

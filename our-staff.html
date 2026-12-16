@@ -1,0 +1,27 @@
+---
+title: Our Staff
+permalink: /our-staff
+redirect_from:
+  - /become-a-counselor
+# Staff bios and photos live in _data/staff.yml.
+join_text: JOIN OUR STAFF HERE
+join_url: https://lostcoast.campintouch.com/ui/forms/application/staff/App
+---
+<div class="wrap">
+  <ul class="staff-list">
+    {%- for person in site.data.staff %}
+    <li class="staff-card">
+      <img src="{% include img-src.html src=person.photo w=600 %}" alt="{{ person.alt }}" loading="lazy">
+      <div class="staff-bio">
+        {{ person.bio | markdownify }}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+
+  <section class="join-staff">
+    <p class="join-mark">{{ site.title | upcase }}</p>
+    <p class="join-tag">{{ site.tagline }}</p>
+    <a class="button" href="{{ page.join_url }}">{{ page.join_text }}</a>
+  </section>
+</div>

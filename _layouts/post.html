@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="wrap page post">
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="post-meta">{% if page.author %}{{ page.author }} · {% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time></p>
+  {%- if page.image %}
+  <img class="post-image" src="{% include img-src.html src=page.image w=1200 %}" alt="{{ page.image_alt }}">
+  {%- endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

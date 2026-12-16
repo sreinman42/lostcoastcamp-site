@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  {%- if page.description %}
+  <meta name="description" content="{{ page.description }}">
+  {%- endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Questrial&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}">
+        <span class="wordmark-name">{{ site.title }}</span>
+        <span class="wordmark-tag">{{ site.tagline }}</span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <ul>
+          {%- for item in site.data.navigation %}
+          {%- if item.children %}
+          <li class="has-menu">
+            <details>
+              <summary>{{ item.label }}</summary>
+              <ul>
+                {%- for child in item.children %}
+                <li><a href="{% if child.url contains '://' %}{{ child.url }}{% else %}{{ child.url | relative_url }}{% endif %}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.label }}</a></li>
+                {%- endfor %}
+              </ul>
+            </details>
+          </li>
+          {%- else %}
+          <li><a href="{{ item.url | relative_url }}"{% if item.highlight %} class="nav-highlight"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- endif %}
+          {%- endfor %}
+          <li><button type="button" class="nav-contact" popovertarget="contact-popover">Contact Us</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="banner">
+    <img src="{% include img-src.html src=site.data.images.banner w=1920 %}" alt="{{ site.data.images.banner_alt }}">
+  </div>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <section class="footer-donate">
+        {% include donate.html %}
+      </section>
+      <section class="footer-contact">
+        {% include contact-details.html %}
+      </section>
+      <section class="footer-social">
+        <p>{{ site.data.contact.social_line }}</p>
+        {% include social-icons.html %}
+      </section>
+      <section class="footer-address">
+        <p class="address-label">{{ site.data.contact.address_label }}</p>
+        <address>
+          {%- for line in site.data.contact.address %}
+          {{ line }}<br>
+          {%- endfor %}
+        </address>
+      </section>
+    </div>
+    <p class="wrap copyright">{{ site.data.contact.copyright }}</p>
+  </footer>
+
+  <div id="contact-popover" class="contact-popover" popover>
+    <button type="button" class="popover-close" popovertarget="contact-popover" popovertargetaction="hide" aria-label="Close">&times;</button>
+    {% include contact-details.html %}
+    {% include social-icons.html %}
+  </div>
+</body>
+</html>

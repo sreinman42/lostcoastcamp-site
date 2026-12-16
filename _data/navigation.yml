@@ -1,0 +1,23 @@
+# Main menu. "children" makes a drop-down.
+- label: Home
+  url: /
+- label: FAQs for new campers
+  url: /faq
+- label: Our Staff
+  url: /our-staff
+- label: About Camp
+  children:
+    - label: Privacy Policies
+      # Still the Google Doc until the privacy page is brought over.
+      url: https://docs.google.com/document/d/1-J1uFE6Brk-1SF3I9r8aWhIgVPyoO5MDYqX_cqA3GKk/edit?usp=sharing
+    - label: About Sessions
+      url: /about-sessions
+    - label: Camp Activities
+      url: /camp-activities
+    - label: Packing Lists
+      url: /packing-lists
+- label: Blog
+  url: /blog
+- label: Register for Camp Here
+  url: /register
+  highlight: true

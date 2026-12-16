@@ -1,0 +1,30 @@
+registration_date: January 1 2027
+registration_label: Registration opens
+overnight_heading: OVERNIGHT CAMPS
+day_heading: DAY CAMPS
+camperships_line: ++CAMPERSHIPS ALWAYS AVAILABLE
+
+overnight:
+  - name: Teen Leadership and Backpacking Camp
+    ages: Ages 13-15
+    dates: June 19-26
+  - name: Junior Counselor Training Camp
+    ages: Ages 15-17
+    dates: T June 29- F July 2
+  - name: Ranch & Wild Camp
+    ages: Ages 8 - 10
+    dates: M July 5- F July 9
+  - name: Makers Camp
+    ages: Ages 11 - 13
+    dates: M July 12- T July 20
+  - name: River & Adventure Camp
+    ages: Ages 9 - 12
+    dates: Sat July 24- SatJuly 31
+
+day:
+  - name: Pathfinders Day Camp
+    ages: Ages 5 -7
+    dates: M July 12- F July 16
+  - name: Trailblazers Day Camp
+    ages: Ages 6 - 8
+    dates: M July 19- F July 23

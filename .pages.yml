@@ -1,0 +1,178 @@
+# Pages CMS configuration (https://pagescms.org)
+# Defines the forms directors see. Nothing here appears on the website.
+
+media:
+  input: assets/images
+  output: /assets/images
+
+components:
+  photo:
+    fields:
+      - name: src
+        label: Photo
+        type: image
+      - name: alt
+        label: Photo description (for screen readers)
+        type: string
+
+content:
+  - name: sessions
+    label: Home page — sessions and dates
+    type: file
+    path: _data/sessions.yml
+    fields:
+      - name: registration_date
+        label: Registration date
+        type: string
+      - name: registration_label
+        label: Text under the date
+        type: string
+      - name: overnight_heading
+        label: Overnight camps heading
+        type: string
+      - name: overnight
+        label: Overnight camps
+        list: true
+        fields:
+          - { name: name, label: Camp name, type: string }
+          - { name: ages, label: Ages, type: string }
+          - { name: dates, label: Dates, type: string }
+      - name: day_heading
+        label: Day camps heading
+        type: string
+      - name: day
+        label: Day camps
+        list: true
+        fields:
+          - { name: name, label: Camp name, type: string }
+          - { name: ages, label: Ages, type: string }
+          - { name: dates, label: Dates, type: string }
+      - name: camperships_line
+        label: Camperships line
+        type: string
+
+  - name: staff
+    label: Our Staff
+    type: file
+    path: _data/staff.yml
+    list: true
+    fields:
+      - name: photo
+        label: Photo
+        type: image
+      - name: alt
+        label: Photo description (for screen readers)
+        type: string
+      - name: bio
+        label: Bio
+        type: rich-text
+
+  - name: about-sessions
+    label: About Sessions page
+    type: file
+    path: about-sessions.md
+    fields: &page_fields
+    - name: title
+      label: Page title (browser tab)
+      type: string
+    - name: permalink
+      type: string
+      hidden: true
+    - name: redirect_from
+      type: string
+      list: true
+      hidden: true
+    - name: photos
+      label: Photos
+      component: photo
+      list: true
+    - name: body
+      label: Page text
+      type: rich-text
+
+  - name: camp-activities
+    label: Camp Activities page
+    type: file
+    path: camp-activities.md
+    fields: *page_fields
+
+  - name: packing-lists
+    label: Packing Lists page
+    type: file
+    path: packing-lists.md
+    fields: *page_fields
+
+  - name: teen-packing-list
+    label: Teen Leadership packing list page
+    type: file
+    path: teen-packing-list.md
+    fields: *page_fields
+
+  - name: faq
+    label: FAQs page
+    type: file
+    path: faq.md
+    fields: *page_fields
+
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, date]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: author
+        label: Author
+        type: string
+      - name: date
+        label: Date
+        type: date
+      - name: image
+        label: Photo
+        type: image
+      - name: image_alt
+        label: Photo description (for screen readers)
+        type: string
+      - name: permalink
+        type: string
+        hidden: true
+      - name: body
+        label: Post text
+        type: rich-text
+
+  - name: contact
+    label: Contact details and footer
+    type: file
+    path: _data/contact.yml
+    fields:
+      - { name: person, label: Contact person, type: string }
+      - name: phones
+        label: Phone numbers
+        list: true
+        fields:
+          - { name: number, label: Number, type: string }
+          - { name: note, label: Note, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: email_subject, label: Email subject line, type: string }
+      - { name: social_line, label: Social media line, type: string }
+      - { name: address_label, label: Address label, type: string }
+      - { name: address, label: Mailing address lines, type: string, list: true }
+      - { name: copyright, label: Copyright line, type: string }
+      - name: social
+        label: Social media links
+        fields:
+          - { name: facebook, label: Facebook, type: string }
+          - { name: instagram, label: Instagram, type: string }
+          - { name: yelp, label: Yelp, type: string }
+      - name: donate
+        label: Donate button
+        fields:
+          - { name: heading, label: Text above the button, type: string }
+          - { name: paypal_business, label: PayPal account email, type: string }
+          - { name: paypal_item_name, label: PayPal donation description, type: string }

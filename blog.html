@@ -1,0 +1,22 @@
+---
+title: Blog
+permalink: /blog
+---
+<div class="wrap">
+  <ul class="post-list">
+    {%- for post in site.posts %}
+    <li class="post-card">
+      {%- if post.image %}
+      <img src="{% include img-src.html src=post.image w=600 %}" alt="{{ post.image_alt }}" loading="lazy">
+      {%- endif %}
+      <div>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        <p class="post-meta">{% if post.author %}{{ post.author }} · {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time></p>
+        {%- if post.excerpt and post.excerpt != "" %}
+        <div class="post-excerpt">{{ post.excerpt }}</div>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</div>

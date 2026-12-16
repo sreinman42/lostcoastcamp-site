@@ -1,0 +1,38 @@
+# Site settings
+title: Lost Coast Camp
+tagline: since 1997
+
+# While the site is a test site at sreinman42.github.io/lostcoastcamp-site,
+# baseurl must be "/lostcoastcamp-site". When lostcoastcamp.org is pointed
+# here, change baseurl to "" and url to "https://www.lostcoastcamp.org".
+url: "https://sreinman42.github.io"
+baseurl: "/lostcoastcamp-site"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-redirect-from
+
+# Blog posts keep their old Wix addresses (/post/...) unless they set their own.
+permalink: /post/:title
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - .pages.yml
+  - Gemfile
+  - Gemfile.lock
+  - vendor

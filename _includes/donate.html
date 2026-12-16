@@ -1,0 +1,10 @@
+{%- assign d = site.data.contact.donate -%}
+<div class="donate">
+  <p class="donate-heading">{{ d.heading }}</p>
+  <form action="https://www.paypal.com/donate" method="post" target="_top">
+    <input type="hidden" name="business" value="{{ d.paypal_business }}">
+    <input type="hidden" name="item_name" value="{{ d.paypal_item_name }}">
+    <input type="hidden" name="currency_code" value="USD">
+    <button type="submit" class="button button-donate" aria-label="Donate with PayPal">Donate</button>
+  </form>
+</div>

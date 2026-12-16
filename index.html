@@ -1,0 +1,67 @@
+---
+layout: default
+title: Home
+# Home page text. Session dates and the registration date live in _data/sessions.yml.
+welcome_heading: Welcome to Lost Coast Camp
+welcome_tagline: Where strangers become friends, and friendships last forever -- since 1997
+recap: This summer of 2026 was perhaps our best and smoothest in 29 years of Lost Coast Camp. We practiced the Art of Welcome for 167 campers and families through all the opening day rituals that fostered connection and introduced the joy and magic of camp.
+recap_photo: https://static.wixstatic.com/media/066d5b_7176f0182e5f4461ab9efabdc33167c8~mv2.jpeg
+recap_photo_alt: ""
+photos:
+  - src: https://static.wixstatic.com/media/1f9ecb_201b35b899794c278338b7f89eca8dee~mv2.jpg
+    alt: ""
+  - src: https://static.wixstatic.com/media/ec2f3b_20e3849777214f10b80824a5b745145f~mv2.jpg
+    alt: ""
+  - src: https://static.wixstatic.com/media/066d5b_a3ec5c0d03cb40999f780d7bc7a1eddf~mv2.jpg
+    alt: ""
+---
+{%- assign s = site.data.sessions -%}
+<section class="welcome wrap">
+  <h1>{{ page.welcome_heading }}</h1>
+  <p class="tagline">{{ page.welcome_tagline }}</p>
+</section>
+
+<section class="wrap registration-callout">
+  <p class="reg-date">{{ s.registration_date }}</p>
+  <p class="reg-label">{{ s.registration_label }}</p>
+  <a class="button" href="{{ '/register' | relative_url }}">Register for Camp Here</a>
+</section>
+
+<section class="wrap sessions">
+  <div class="session-group">
+    <h2>{{ s.overnight_heading }}</h2>
+    <ul class="session-list">
+      {%- for c in s.overnight %}
+      <li class="session-card">
+        <h3>{{ c.name }}</h3>
+        <p class="session-ages">{{ c.ages }}</p>
+        <p class="session-dates">{{ c.dates }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="session-group">
+    <h2>{{ s.day_heading }}</h2>
+    <ul class="session-list">
+      {%- for c in s.day %}
+      <li class="session-card">
+        <h3>{{ c.name }}</h3>
+        <p class="session-ages">{{ c.ages }}</p>
+        <p class="session-dates">{{ c.dates }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p class="camperships">{{ s.camperships_line }}</p>
+  </div>
+</section>
+
+<section class="wrap recap">
+  <img src="{% include img-src.html src=page.recap_photo w=900 %}" alt="{{ page.recap_photo_alt }}">
+  <p>{{ page.recap }}</p>
+</section>
+
+<section class="wrap home-photos photo-grid">
+  {%- for p in page.photos %}
+  <img src="{% include img-src.html src=p.src w=900 %}" alt="{{ p.alt }}" loading="lazy">
+  {%- endfor %}
+</section>

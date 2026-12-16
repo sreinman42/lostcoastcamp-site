@@ -1,0 +1,8 @@
+{%- assign c = site.data.contact -%}
+<p class="contact-person">{{ c.person }}</p>
+<ul class="contact-lines">
+  {%- for p in c.phones %}
+  <li><a href="tel:{{ p.number | remove: '-' }}">{{ p.number }}</a> {{ p.note }}</li>
+  {%- endfor %}
+  <li><a href="mailto:{{ c.email }}?subject={{ c.email_subject | uri_escape }}">{{ c.email }}</a></li>
+</ul>

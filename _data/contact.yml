@@ -1,0 +1,23 @@
+person: Josie Brown, Founder & Executive Director
+phones:
+  - number: 707-498-7732
+    note: (c)
+  - number: 707-595-0252
+    note: (during camp)
+email: support@lostcoastcamp.org
+email_subject: Lost Coast Camp Inquiry
+social_line: Stay connected with us on Facebook and Instagram both @lostcoastcamp
+address_label: "Mailing Address:"
+address:
+  - P.O. BOX 110
+  - 2001 Conklin Creek Rd. at 7B Ranch
+  - Petrolia, CA 95558
+copyright: ©2026 by Lost Coast Camp.
+social:
+  facebook: https://www.facebook.com/Lostcoastcamp/
+  instagram: https://www.instagram.com/lostcoastcamp/
+  yelp: https://www.yelp.com/biz/lost-coast-camp-petrolia
+donate:
+  heading: and we always need support for our campership fund
+  paypal_business: Lostcoastcamp@gmail.com
+  paypal_item_name: camperhips

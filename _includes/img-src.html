@@ -1,0 +1,11 @@
+{%- comment -%}
+Image address helper. Placeholder photos still live on Wix; they are requested
+at a sensible size. Local photos (in assets/images) are used as-is.
+Usage: {% include img-src.html src=page.photo w=800 %}
+{%- endcomment -%}
+{%- assign w = include.w | default: 1200 -%}
+{%- if include.src contains "wixstatic.com" -%}
+{{ include.src }}/v1/fit/w_{{ w }},h_{{ w }},q_85/{{ include.src | split: "/" | last }}
+{%- else -%}
+{{ include.src | relative_url }}
+{%- endif -%}
