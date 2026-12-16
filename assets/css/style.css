@@ -363,3 +363,8 @@ main { padding-bottom: 4rem; }
 
 /* Text-only pages: center the reading column */
 .page:not(.page-with-photos) .prose { margin-inline: auto; }
+
+/* Painting banner: show the whole picture, no cropping */
+.photo-banner-painting img { height: auto; max-height: none; object-fit: contain; }
+/* Staff photos: crop from the top so heads stay in frame */
+.staff-card img { object-position: center top; }
