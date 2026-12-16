@@ -356,3 +356,7 @@ main { padding-bottom: 4rem; }
 .prose th, .prose td { border: 1px solid var(--line); padding: .5rem .7rem; text-align: left; vertical-align: top; }
 .prose thead th { background: var(--sand); }
 @media (max-width: 640px) { .prose table { display: block; overflow-x: auto; } }
+
+/* Staff page: centered, comfortable reading width */
+.staff-list, .join-staff { max-width: 58rem; margin-inline: auto; }
+.photo-banner-orchard img { object-position: center 25%; }
