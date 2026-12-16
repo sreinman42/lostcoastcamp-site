@@ -16,6 +16,33 @@ components:
         type: string
 
 content:
+  - name: home-message
+    label: Home page — Josie's message
+    type: file
+    path: _data/home_message.yml
+    fields:
+      - name: message
+        label: Message
+        type: rich-text
+      - name: photo
+        label: Photo
+        type: image
+      - name: photo_alt
+        label: Photo description (for screen readers)
+        type: string
+
+  - name: site-photos
+    label: Banner photos
+    type: file
+    path: _data/images.yml
+    fields:
+      - { name: banner, label: Top banner (every page), type: image }
+      - { name: banner_alt, label: Top banner description, type: string }
+      - { name: home_painting, label: Home page — painting banner, type: image }
+      - { name: home_painting_alt, label: Painting banner description, type: string }
+      - { name: home_orchard, label: Home page — bottom banner, type: image }
+      - { name: home_orchard_alt, label: Bottom banner description, type: string }
+
   - name: sessions
     label: Home page — sessions and dates
     type: file

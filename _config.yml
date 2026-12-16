@@ -12,6 +12,9 @@ markdown: kramdown
 kramdown:
   input: GFM
   hard_wrap: false
+  # Keep punctuation exactly as written (no curly quotes or auto dashes).
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols: {hellip: "...", mdash: "---", ndash: "--", laquo: "<<", raquo: ">>", laquo_space: "<< ", raquo_space: " >>"}
 
 plugins:
   - jekyll-redirect-from

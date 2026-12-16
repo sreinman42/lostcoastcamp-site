@@ -1,3 +1,8 @@
 # Site-wide photos. Placeholders from the old Wix site; swap for files in assets/images.
 banner: https://static.wixstatic.com/media/1f9ecb_e1c4ac5fb31d4ad5b1b96ee470f69a98~mv2.jpg
 banner_alt: ""
+# Home page banners
+home_painting: https://static.wixstatic.com/media/1f9ecb_201b35b899794c278338b7f89eca8dee~mv2.jpg
+home_painting_alt: ""
+home_orchard: https://static.wixstatic.com/media/066d5b_a3ec5c0d03cb40999f780d7bc7a1eddf~mv2.jpg
+home_orchard_alt: ""
