@@ -360,3 +360,6 @@ main { padding-bottom: 4rem; }
 /* Staff page: centered, comfortable reading width */
 .staff-list, .join-staff { max-width: 58rem; margin-inline: auto; }
 .photo-banner-orchard img { object-position: center 25%; }
+
+/* Text-only pages: center the reading column */
+.page:not(.page-with-photos) .prose { margin-inline: auto; }
