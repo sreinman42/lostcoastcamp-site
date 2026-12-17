@@ -1,41 +1,58 @@
-# Each person: a photo and a bio. In the bio, **double asterisks** make text bold.
-# Photos are placeholders served from the old Wix site; replace each with a file
-# in assets/images (for example: /assets/images/maria.jpg).
-- photo: /assets/images/staff-farmer-john.jpg
-  alt: ""
-  bio: |
-    **"Farmer John"** Brown is a beloved part of our summer camp and 7B ranch. He takes the campers on exciting hayrides, helps campers feed cows and appreciate ranch life. He ends each day singing old folk songs at campfire, creating unforgettable memories for everyone to enjoy together.
-
-- photo: /assets/images/staff-maria.jpg
-  alt: ""
-  bio: |
-    **Maria Vollmar,** our Camp Director, also known as the Barefoot Boss, has been part of camp life since 2013 when she arrived as a teen backpacker. A UC Davis Wildlife Conservation graduate, Maria inspires every person around her to care about our Earth. Oh yes, and without a doubt, she is also a very accomplished artist and spellbinding storyteller!
-
-- photo: /assets/images/staff-jack.jpg
-  alt: ""
-  bio: |
-    **Jack Brown,** is a LCC Board member and Administrative Assistant,and also has been a Teen Backpack Trip leader. In 2022, he guided Lost Coast Camp’s very difficult move to our brand-new site on his family’s 7B Ranch. He continues to serve on our Board of Directors.
-
-    Jack’s two children, Shamsi (15) and Zina (11), have been part of the camp community since their early days as Day Camp Trailblazers.
-
-- photo: /assets/images/staff-hope.jpg
-  alt: ""
-  bio: |
-    **Hope Reinman, our Chief Chef and Kitchen Manager** fills our summer camp days with incredible meals made from local meats, fresh salads, and a special dessert each day. With snacks always at the ready, she keeps campers energized and happy.
-
-    Her daily wisdom, warmth, and love nourish our entire community just as much as her unforgettable food. You'll get to try her Sloppy Josie's here at camp.
-
 - photo: /assets/images/staff-josie.jpg
-  alt: ""
-  bio: |
-    **Josie Brown** is the visionary founder of the camp, following in the foot steps of her father, blending outdoor adventure with creative learning. Driven by her lifelong passion for youth, her leadership inspires campers and staff to grow, explore, and thrive together every single day.
+  bio: >
+    **Josie Brown** is the visionary founder of the camp, following in the foot
+    steps of her father, blending outdoor adventure with creative learning.
+    Driven by her lifelong passion for youth, her leadership inspires campers
+    and staff to grow, explore, and thrive together every single day.
+- photo: /assets/images/staff-farmer-john.jpg
+  bio: >
+    **"Farmer John"** Brown is a beloved part of our summer camp and 7B ranch.
+    He takes the campers on exciting hayrides, helps campers feed cows and
+    appreciate ranch life. He ends each day singing old folk songs at campfire,
+    creating unforgettable memories for everyone to enjoy together.
+- photo: /assets/images/staff-maria.jpg
+  bio: >-
+    **Maria Vollmar,** our former Camp Director and newest member of our Lost
+    Coast Camp Board of Directors, also known as the Barefoot Boss, has been
+    part of camp life since 2013 when she arrived as a teen backpacker. A UC
+    Davis Wildlife Conservation graduate, Maria inspires every person around her
+    to care about our Earth. Oh yes, and without a doubt, she is also a very
+    accomplished artist and spellbinding storyteller!
+- photo: /assets/images/staff-jack.jpg
+  bio: >
+    **Jack Brown,** is a LCC Board member and Administrative Assistant,and also
+    has been a Teen Backpack Trip leader. In 2022, he guided Lost Coast Camp’s
+    very difficult move to our brand-new site on his family’s 7B Ranch. He
+    continues to serve on our Board of Directors.
 
+
+    Jack’s two children, Shamsi (15) and Zina (11), have been part of the camp
+    community since their early days as Day Camp Trailblazers.
+- photo: /assets/images/staff-hope.jpg
+  bio: >
+    **Hope Reinman, our Chief Chef and Kitchen Manager** fills our summer camp
+    days with incredible meals made from local meats, fresh salads, and a
+    special dessert each day. With snacks always at the ready, she keeps campers
+    energized and happy.
+
+
+    Her daily wisdom, warmth, and love nourish our entire community just as much
+    as her unforgettable food. You'll get to try her Sloppy Josie's here at
+    camp.
 - photo: /assets/images/staff-solomon.jpg
-  alt: ""
-  bio: |
-    **Solomon Reinman**, Teen Leadership Director and Administration Assistant, has been part of Lost Coast Camp since age five. A U C SantaCruz Computer Science, Mathmatics and Bioinformatics graduate, he loves rock climbing and surfing the Pacific. Solomon excels at guiding teens into the wilderness and has also advanced camp operations by introducing new administrative technology, helping the team work smarter and better.
-
+  bio: >
+    **Solomon Reinman**, Teen Leadership Director and Administration Assistant,
+    has been part of Lost Coast Camp since age five. A U C SantaCruz Computer
+    Science, Mathmatics and Bioinformatics graduate, he loves rock climbing and
+    surfing the Pacific. Solomon excels at guiding teens into the wilderness and
+    has also advanced camp operations by introducing new administrative
+    technology, helping the team work smarter and better.
 - photo: /assets/images/staff-drew.jpg
-  alt: ""
-  bio: |
-    **Drew Duncan** is our Assistant Director and Admin Assistant. She brings a mix of Southern warmth and West Coast energy to our camp community. She holds a Master’s in College Student Service Administration from Oregon State University and a Bachelor’s in Psychology from Louisiana State University. During the school year, she is a Certified Wellness Coach at a middle school in Eureka, supporting students as they navigate school and life. Whether at camp or at home, her trusty sidekick Clover is never far behind.
+  bio: >-
+    **Drew Duncan** is our American Camp Association Manager. She brings a mix
+    of Southern warmth and West Coast energy to our camp community. She holds a
+    Master’s in College Student Service Administration from Oregon State
+    University and a Bachelor’s in Psychology from Louisiana State University.
+    During the school year, she is a Certified Wellness Coach at a middle school
+    in Eureka, supporting students as they navigate school and life. Whether at
+    camp or at home, her trusty sidekick Clover is never far behind.
