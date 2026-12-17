@@ -2,17 +2,17 @@
 title: About Sessions
 permalink: /about-sessions
 photos:
-  - src: https://static.wixstatic.com/media/066d5b_96cd9c2845bd43a8a34af7e4856e1625~mv2.jpg
+  - src: /assets/images/sessions-1.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_8d652a9b56d84efa8e4518420dc64684~mv2.jpg
+  - src: /assets/images/sessions-2.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/ec2f3b_7336efb2c75d4fe684c9a648aa9f027a~mv2.jpeg
+  - src: /assets/images/sessions-3.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_99d0a47b149948ab9bcc3bb6b7184df2~mv2.jpg
+  - src: /assets/images/sessions-4.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_686375b15e5942b3ba15171f68149916~mv2.jpg
+  - src: /assets/images/sessions-5.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_52832ac8139c4d05845d4800fbddb229~mv2.jpg
+  - src: /assets/images/sessions-6.jpg
     alt: ""
 ---
 

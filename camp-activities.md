@@ -2,21 +2,21 @@
 title: Camp Activities
 permalink: /camp-activities
 photos:
-  - src: https://static.wixstatic.com/media/066d5b_1ccdde3570d442b3a66ac10ebc9c4de6~mv2_d_3456_4608_s_4_2.jpg
+  - src: /assets/images/activities-1.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_c8b0d77e75d94e1dadf3338603c9bf02~mv2_d_3264_2448_s_4_2.jpg
+  - src: /assets/images/activities-2.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_c1c29c44fba54fe7b14465a4a32f2881~mv2_d_2319_1581_s_2.jpg
+  - src: /assets/images/activities-3.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_f919d0ab4ac24fadbd7022fd523de49a~mv2.jpg
+  - src: /assets/images/activities-4.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_ba9ac45d4de8468b86eed351d9890901~mv2.jpg
+  - src: /assets/images/activities-5.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_45816dba105c4c93b0b643d121be5201~mv2.jpg
+  - src: /assets/images/activities-6.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_adff2f433a694fa0bede52169cb83da8~mv2.jpg
+  - src: /assets/images/activities-7.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_5a28aac80bd74fc186f4cd32c76f70b3~mv2_d_1536_2048_s_2.jpg
+  - src: /assets/images/activities-8.jpg
     alt: ""
 ---
 

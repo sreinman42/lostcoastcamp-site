@@ -4,9 +4,9 @@ permalink: /packing-lists
 redirect_from:
   - /welcome-packet
 photos:
-  - src: https://static.wixstatic.com/media/066d5b_17d08212b69c45958f45af1aed3cef4d~mv2.jpg
+  - src: /assets/images/packing-1.jpg
     alt: ""
-  - src: https://static.wixstatic.com/media/066d5b_5ca3689f14b343ee875e868a37533752~mv2_d_3024_4032_s_4_2.jpg
+  - src: /assets/images/packing-2.jpg
     alt: ""
 ---
 
