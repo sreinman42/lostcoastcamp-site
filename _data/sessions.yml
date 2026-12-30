@@ -1,9 +1,6 @@
-registration_date: January 1 2027
+registration_date: January 1st, 2027
 registration_label: Registration opens
 overnight_heading: OVERNIGHT CAMPS
-day_heading: DAY CAMPS
-camperships_line: ++CAMPERSHIPS ALWAYS AVAILABLE
-
 overnight:
   - name: Teen Leadership and Backpacking Camp
     ages: Ages 13-15
@@ -20,7 +17,7 @@ overnight:
   - name: River & Adventure Camp
     ages: Ages 9 - 12
     dates: Sat July 24- SatJuly 31
-
+day_heading: DAY CAMPS
 day:
   - name: Pathfinders Day Camp
     ages: Ages 5 -7
@@ -28,3 +25,4 @@ day:
   - name: Trailblazers Day Camp
     ages: Ages 6 - 8
     dates: M July 19- F July 23
+camperships_line: ++CAMPERSHIPS ALWAYS AVAILABLE
