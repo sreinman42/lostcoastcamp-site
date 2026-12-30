@@ -11,4 +11,4 @@ Source for the Lost Coast Camp website, built with Jekyll and hosted on GitHub P
 - Styles: `assets/css/style.css`
 - Editor setup for Pages CMS: `.pages.yml`
 
-When the site moves to lostcoastcamp.org, set `baseurl: ""` and `url: "https://www.lostcoastcamp.org"` in `_config.yml`.
+The live site is https://lostcoastcamp.org (set in `CNAME` and `_config.yml`).

@@ -2,11 +2,9 @@
 title: Lost Coast Camp
 tagline: since 1997
 
-# While the site is a test site at sreinman42.github.io/lostcoastcamp-site,
-# baseurl must be "/lostcoastcamp-site". When lostcoastcamp.org is pointed
-# here, change baseurl to "" and url to "https://www.lostcoastcamp.org".
-url: "https://sreinman42.github.io"
-baseurl: "/lostcoastcamp-site"
+# The live address. The CNAME file must contain the same domain.
+url: "https://lostcoastcamp.org"
+baseurl: ""
 
 markdown: kramdown
 kramdown:
@@ -18,6 +16,7 @@ kramdown:
 
 plugins:
   - jekyll-redirect-from
+  - jekyll-sitemap
 
 # Blog posts keep their old Wix addresses (/post/...) unless they set their own.
 permalink: /post/:title
