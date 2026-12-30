@@ -24,7 +24,7 @@ photos:
 
 ## Recreation:
 
-During free time campers may play catch, play group games, work on crafts, read, blackberry picking, etc. as long as accompanied by a staff member
+During free time campers may play catch, play group games, work on crafts, read, blackberry picking, etc. as long as accompanied by a staff member.
 
 ## Art:
 
@@ -38,7 +38,7 @@ Painting, mask-making, friendship bracelets, origami, drawing, clay, or any othe
 
 Just a short walk from camp to the river, followed by monitored swim time, water play, digging in the sand, and lounging.
 
-## Camp Costumes Parties:
+## Camp Costume Parties:
 
 Costume time allows for as many wacky clothing combinations as you can imagine. Often part of Camp Carnival which includes face painting, dance party, and mini-games.
 
@@ -56,7 +56,7 @@ An adventure to nearby Mattole Beach which allows for building driftwood forts, 
 
 ## Ranch Day:
 
-Feed Leeroy the Llama and herd of cows right here on 7B ranch. Harvest plants from their garden and meet the chickens.
+Feed Leeroy the Llama and herd of cows right here on 7B Ranch. Harvest plants from their garden and meet the chickens.
 
 ## Canoes:
 
@@ -64,7 +64,7 @@ Launch onto the river in canoes with a counselor and paddle around. Other activi
 
 ## Hayride:
 
-Campers and staff take a hayride in a wagon pulled by a tractor for an unforgettable sunset view of 7 B ranch. Songs are sung along the way, and staff who are walking outside the wagon pick blackberries to give to campers and staff in the wagon. Wagon never goes over 5mph.
+Campers and staff take a hayride in a wagon pulled by a tractor for an unforgettable sunset view of 7B Ranch. Songs are sung along the way, and staff who are walking outside the wagon pick blackberries to give to campers and staff in the wagon. Wagon never goes over 5mph.
 
 ## Challenge Course:
 

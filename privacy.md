@@ -61,7 +61,7 @@ We collect personal information that you voluntarily provide to us when you regi
 
 **Payment Data.** We may collect data necessary to process your payment if you choose to make purchases, such as your payment instrument number, and the security code associated with your payment instrument. All payment data is handled and stored by CampMinder. You may find their privacy notice link(s) here: [https://campminder.pactsafe.io/](https://campminder.pactsafe.io/) and [https://www.classy.org/terms/privacy/](https://www.classy.org/terms/privacy/).
 
-**Mobile Information:** Mobile phone data information is collected by Twillo. You may find their privacy notice link(s) here [Twilio Recommended Terms of Use](https://www.twilio.com/en-us/legal/aup)
+**Mobile Information:** Mobile phone data information is collected by Twilio. You may find their privacy notice link(s) here [Twilio Recommended Terms of Use](https://www.twilio.com/en-us/legal/aup)
 
 No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing to subcontractors in support services, such as customer service, is permitted. All other use case categories exclude text messaging originator opt-in data and consent; this information will not be shared with third parties.
 
@@ -145,9 +145,9 @@ Your privacy rights include the right to know what personal information a busine
 
 **Withdrawing your consent:** If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us at Lostcoastcamp.org.
 
-**Opting out of marketing and promotional communications:** You can unsubscribe from our marketing and promotional communications at any time by clicking on the unsubscribe link in the emails that we send, replying "STOP" or "UNSUBSCRIBE" to the SMS messages that we send, You will then be removed from the marketing lists. However, we may still communicate with you — for example, to send you service-related messages that are necessary for the administration and use of your account, to respond to service requests, or for other non-marketing purposes.
+**Opting out of marketing and promotional communications:** You can unsubscribe from our marketing and promotional communications at any time by clicking on the unsubscribe link in the emails that we send, replying "STOP" or "UNSUBSCRIBE" to the SMS messages that we send. You will then be removed from the marketing lists. However, we may still communicate with you — for example, to send you service-related messages that are necessary for the administration and use of your account, to respond to service requests, or for other non-marketing purposes.
 
-**Mobile Information:** Mobile phone data information is collected by Twillo. You may find their privacy notice link(s) here [Twilio Recommended Terms of Use](https://www.twilio.com/en-us/legal/aup)
+**Mobile Information:** Mobile phone data information is collected by Twilio. You may find their privacy notice link(s) here [Twilio Recommended Terms of Use](https://www.twilio.com/en-us/legal/aup)
 
 No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing to subcontractors in support services, such as customer service, is permitted. All other use case categories exclude text messaging originator opt-in data and consent; this information will not be shared with third parties.
 
@@ -279,7 +279,7 @@ The General Data Protection Regulation (GDPR) and UK GDPR require us to explain 
 
 ### Will your information be shared with anyone else?
 
-We may disclose your personal information with our service providers pursuant to a written contract between us and each service provider"
+We may disclose your personal information with our service providers pursuant to a written contract between us and each service provider
 
 We may use your personal information for our own business purposes, such as for undertaking internal research for technological development and demonstration. This is not considered to be "selling" of your personal information.
 

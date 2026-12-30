@@ -16,11 +16,11 @@ overnight:
     dates: M July 12- T July 20
   - name: River & Adventure Camp
     ages: Ages 9 - 12
-    dates: Sat July 24- SatJuly 31
+    dates: Sat July 24- Sat July 31
 day_heading: DAY CAMPS
 day:
   - name: Pathfinders Day Camp
-    ages: Ages 5 -7
+    ages: Ages 5 - 7
     dates: M July 12- F July 16
   - name: Trailblazers Day Camp
     ages: Ages 6 - 8

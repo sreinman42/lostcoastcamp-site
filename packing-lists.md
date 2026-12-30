@@ -49,7 +49,7 @@ Please label all your camper’s clothes and gear so we can return lost items. L
 
 ### Toiletries:
 
-(put these in ziplock bag)
+(put these in a ziplock bag)
 
 - Toothbrush and toothpaste
 - Hairbrush and hair ties
@@ -85,5 +85,3 @@ All other prohibited items, including cell phones, will be confiscated by Camp s
 ## COMMUNICATION
 
 Write letters or cards to your camper (P.O. Box 110 Petrolia, 95558), but phone him/her only if there is an emergency. Campers may not receive phone calls while at camp. You may send emails or regular mail to your camper. A camp # is 707-498-7732 or 707-595-0252
-
-## WHAT TO BRING for Teen Leadership/BP [HERE](teen-packing-list)

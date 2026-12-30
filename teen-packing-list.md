@@ -2,6 +2,7 @@
 layout: page
 title: TLC Packing List
 permalink: /teen-packing-list
+published: false
 ---
 
 # TLC PACKING LIST 2023!
@@ -13,7 +14,7 @@ Director Solomon, Kellen, Drew and Serenity
 ### Schedule for this year:
 
 - June 22 2pm - arrive at camp and prep for the backpacking trip.
-- June 24- hiking in and TLC activities on the trial
+- June 24- hiking in and TLC activities on the trail
 - June 28- Hiking out and arrive back at camp, debrief, campfire, and spend the night.
 - June 29 - pickup and goodbyes
 
@@ -25,11 +26,11 @@ Director Solomon, Kellen, Drew and Serenity
 - 1 pair of pants for lounging in and doing TLC activities (light sweatpants, leggings, etc)
 - 1 pair of shorts
 - 1 shirt for hiking in
-- 2 shirt for camping in
+- 2 shirts for camping in
 - 1 pair of long johns
 - 4 pairs of socks (2 for hiking)
 - 4 pairs of underwear
-- **HIKING SHOES** (this is very important, you want your feet to be happy and vans will not keep them happy)
+- **HIKING SHOES** (this is very important, you want your feet to be happy and Vans will not keep them happy)
 - 1 warm jacket
 - 1 rain jacket
 - 1 swimsuit
@@ -47,7 +48,7 @@ Director Solomon, Kellen, Drew and Serenity
 - Headlamp
 - Whistle
 - Pocket knife*
-- Bowel, cup, spoon
+- Bowl, cup, spoon
 
 ### Extra:
 

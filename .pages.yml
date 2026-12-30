@@ -133,7 +133,22 @@ content:
     label: Teen Leadership packing list page
     type: file
     path: teen-packing-list.md
-    fields: *page_fields
+    fields:
+      - name: published
+        label: Show this page on the website
+        type: boolean
+      - name: title
+        label: Page title (browser tab)
+        type: string
+      - name: layout
+        type: string
+        hidden: true
+      - name: permalink
+        type: string
+        hidden: true
+      - name: body
+        label: Page text
+        type: rich-text
 
   - name: faq
     label: FAQs page
