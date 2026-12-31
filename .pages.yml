@@ -94,6 +94,13 @@ content:
       - { name: note, label: Line under the link, type: string }
       - { name: help_title, label: Help box title, type: string }
       - { name: help_text, label: Help box text (the box shows once this is filled in), type: rich-text }
+      - name: help_codes
+        label: Promotional codes (listed under the help box text)
+        list: true
+        fields:
+          - { name: code, label: Code, type: string }
+          - { name: tier, label: Tier, type: string }
+          - { name: note, label: Percent of tuition, type: string }
       - { name: photo, label: Photo, type: image }
       - { name: photo_alt, label: Photo description (for screen readers), type: string }
 

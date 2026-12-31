@@ -53,6 +53,16 @@ redirect_from:
   <section class="register-help">
     <h2>{{ r.help_title }}</h2>
     {{ r.help_text | markdownify }}
+    {%- if r.help_codes.size > 0 %}
+    <dl class="codes">
+      {%- for c in r.help_codes %}
+      <div>
+        <dt>{{ c.code }}</dt>
+        <dd><strong>{{ c.tier }}</strong>{% if c.note and c.note != "" %}<span>{{ c.note }}</span>{% endif %}</dd>
+      </div>
+      {%- endfor %}
+    </dl>
+    {%- endif %}
   </section>
   {%- endif %}
   <img src="{% include img-src.html src=r.photo w=1000 %}" alt="{{ r.photo_alt }}">

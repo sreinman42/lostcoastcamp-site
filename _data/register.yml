@@ -6,6 +6,13 @@ sentence_end: on January 1st, 2027.
 note: Remember, camperships are ALWAYS available!
 # The box on the left appears once help_text has something in it.
 help_title: How to choose a pricing tier during the application
-help_text: ""
+help_text: >-
+  You can apply reduced tuition during the application process by using the codes below. Simply follow the registration link to get started, and look out for the promotional code section, where you will be reminded of the available options. As always, don't hesitate to reach out to us with any questions or concerns.
+help_codes:
+  - { code: No code, tier: Full tuition, note: "" }
+  - { code: SOL27, tier: Solidarity, note: 75% of full tuition }
+  - { code: SUP27, tier: Supported, note: 50% of full tuition }
+  - { code: RED27, tier: Reduced, note: 25% of full tuition }
+  - { code: COM27, tier: Community Access, note: 10% of full tuition }
 photo: /assets/images/register-collage.jpg
 photo_alt: ""

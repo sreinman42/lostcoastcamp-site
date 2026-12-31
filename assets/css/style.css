@@ -396,6 +396,13 @@ main { padding-bottom: 4rem; }
 .register-help { border: 1px solid var(--line); background: var(--white); padding: 1.25rem 1.5rem; }
 .register-help h2 { margin: 0 0 .75rem; }
 .register-help > :last-child { margin-bottom: 0; }
+.codes { margin: 1.25rem 0 0; border-top: 1px solid var(--line); }
+.codes > div { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.codes > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.codes dt { padding: .3rem .4rem; border: 1px solid var(--rust-dark); background: var(--sand); color: var(--rust-dark); font-weight: 700; letter-spacing: .06em; text-align: center; }
+.codes > div:first-child dt { border-color: transparent; background: none; color: var(--ink-soft); letter-spacing: 0; }
+.codes dd { margin: 0; line-height: 1.35; }
+.codes dd span { display: block; color: var(--ink-soft); }
 @media (min-width: 860px) {
   .register-with-help { grid-template-columns: 1fr 1.2fr; grid-template-rows: auto 1fr; gap: 1.5rem 2rem; align-items: start; }
   .register-with-help .register-help { grid-column: 1; grid-row: 1 / 3; align-self: stretch; }
