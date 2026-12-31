@@ -1,0 +1,43 @@
+# The Board's letter and price table on the Register page.
+# The table appears once "sessions" has rows. Each row's prices go in the same order as "tiers".
+title: A note on camperships and pricing
+letter_start: |
+  Dear Lost Coast Camp Families,
+
+  As we look ahead to another summer at Lost Coast Camp, we want to share some important updates about tuition and the way we are approaching camperships for 2027.
+
+  At its heart, Lost Coast Camp is about giving young people the opportunity to spend time outdoors, build meaningful friendships, develop independence and leadership, and become part of a community that extends well beyond the summer. We believe these experiences are incredibly valuable, and we want camp to remain a place where young people from all backgrounds feel welcome and included.
+
+  Over the past several years, we have made intentional investments in Lost Coast Camp. We have put resources toward improving our facilities, strengthening our programs, supporting our staff, and making the camp experience as meaningful and safe as possible. These investments have helped us grow and maintain the quality of the camp experience that families know and love.
+
+  At the same time, we need to be honest about the financial realities of running camp. For the past several years, our tuition has not adequately reflected the actual cost of operating Lost Coast Camp. We have worked hard to keep prices accessible, but our previous tuition structure is no longer sustainable. To continue offering the programs our families value, we need to bring tuition more in line with the true cost of camp.
+
+  ### What's Changing for Summer 2027?
+
+  We are increasing our daily tuition rates for the upcoming summer. The new rates reflect the actual cost of running each program, including staffing, food, supplies, transportation, facilities, and the many other expenses that go into creating a safe and enriching camp experience.
+
+  We also want to clarify that our sessions vary in length. Our Ranch and Wild session is shorter by two days this year, while our Makers session is one day longer, so the total tuition will reflect the number of days in each program.
+
+  ### A New Approach to Camperships
+
+  While tuition is increasing, our commitment to making Lost Coast Camp accessible to all families is not changing. We recognize that families have different financial circumstances, and we don't want the cost of camp to prevent a camper from participating.
+
+  For 2027, we are introducing a Community Supported Camp Pricing model. Rather than having one standard tuition price and a separate campership application process, families will be able to select the tuition tier that best reflects what they are able to contribute.
+
+  The tiers are designed around a shared community model. Families who are able to contribute the full cost of camp help make it possible for other families to participate at a reduced rate. Families who need additional support are equally welcome to choose a lower tier. There is no expectation that families explain or justify their selection. Families will choose the tier below that works best for them.
+session_column: Session
+tiers: []
+sessions: []
+letter_end: |
+  This model is built on the belief that our camp community is stronger when everyone has the opportunity to participate. It allows families to support one another while helping us move toward a more financially sustainable future for the camp.
+
+  ### Looking Ahead
+
+  We know that these tuition increases are significant, and we haven't made this decision lightly. Despite these changes we are still keeping our prices lower than most other camps. We are balancing the rising costs of operating camp with our responsibility to take care of our staff, maintain our property, and continue offering the experiences that make Lost Coast Camp special.
+
+  We also know that tuition alone cannot support everything we hope to accomplish. We will continue seeking private donations, foundation support, and other community partnerships to help sustain camp and provide financial assistance to families. If you would like to learn more about opportunities to contribute please email us at lostcostcamp@gmail.com.
+
+  Thank you for being part of the Lost Coast Camp community. Your support, trust, and continued love of camp makes this place what it is. We are grateful to be able to share another summer with your family and look forward to seeing you at camp in 2027.
+
+  With gratitude,<br>
+  Josie Brown and The Lost Coast Camp Board of Directors

@@ -78,6 +78,23 @@ content:
         label: Camperships line
         type: string
 
+  - name: pricing
+    label: Register page — pricing letter and table
+    type: file
+    path: _data/pricing.yml
+    fields:
+      - { name: title, label: Box title, type: string }
+      - { name: letter_start, label: Letter (above the table), type: rich-text }
+      - { name: session_column, label: Heading for the sessions column, type: string }
+      - { name: tiers, label: Tier names (table columns), type: string, list: true }
+      - name: sessions
+        label: Sessions (table rows)
+        list: true
+        fields:
+          - { name: name, label: Session (# days), type: string }
+          - { name: prices, label: "Prices, in the same order as the tiers", type: string, list: true }
+      - { name: letter_end, label: Letter (below the table), type: rich-text }
+
   - name: staff
     label: Our Staff
     type: file

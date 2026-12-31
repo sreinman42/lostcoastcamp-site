@@ -368,3 +368,14 @@ main { padding-bottom: 4rem; }
 .photo-banner-painting img { height: auto; max-height: none; object-fit: contain; }
 /* Staff photos: crop from the top so heads stay in frame */
 .staff-card img { object-position: center top; }
+
+/* ---------- Letter box on the Register page (opens on click, no JavaScript) ---------- */
+.letter-box { margin-top: 3rem; border: 1px solid var(--line); background: var(--white); }
+.letter-box summary { padding: 1rem 1.25rem; font-size: 1.25rem; cursor: pointer; }
+.letter-box summary:hover { background: var(--sand); }
+.letter-box[open] summary { border-bottom: 1px solid var(--line); }
+.letter { padding: .5rem 1.25rem 1.5rem; margin-inline: auto; }
+.price-scroll { overflow-x: auto; margin: 1.5rem 0; }
+.prose .price-table { display: table; margin: 0; font-size: 1rem; }
+.price-table th, .price-table td { padding: .65rem .8rem; }
+.price-table td, .price-table thead th:not(:first-child) { text-align: right; white-space: nowrap; }

@@ -15,3 +15,38 @@ photo_alt: ""
   </div>
   <img src="{% include img-src.html src=page.photo w=1000 %}" alt="{{ page.photo_alt }}">
 </div>
+
+{%- assign p = site.data.pricing %}
+<section class="wrap">
+  <details class="letter-box">
+    <summary>{{ p.title }}</summary>
+    <div class="letter prose">
+      {{ p.letter_start | markdownify }}
+      {%- if p.sessions.size > 0 %}
+      <div class="price-scroll">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th scope="col">{{ p.session_column }}</th>
+              {%- for t in p.tiers %}
+              <th scope="col">{{ t }}</th>
+              {%- endfor %}
+            </tr>
+          </thead>
+          <tbody>
+            {%- for row in p.sessions %}
+            <tr>
+              <th scope="row">{{ row.name }}</th>
+              {%- for price in row.prices %}
+              <td>{{ price }}</td>
+              {%- endfor %}
+            </tr>
+            {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+      {%- endif %}
+      {{ p.letter_end | markdownify }}
+    </div>
+  </details>
+</section>
