@@ -7,25 +7,12 @@ redirect_from:
 # Wording: _data/register.yml   Letter and prices: _data/pricing.yml
 ---
 {%- assign r = site.data.register -%}
-<div class="wrap register{% if r.help_text and r.help_text != "" %} register-with-help{% endif %}">
-  <div class="register-text">
-    <h1>{{ r.sentence_start }} <a href="{{ r.link_url }}">{{ r.link_text }}</a>{% if r.sentence_end and r.sentence_end != "" %} {{ r.sentence_end }}{% else %}.{% endif %}</h1>
-    <p class="register-note">{{ r.note }}</p>
-  </div>
-  {%- if r.help_text and r.help_text != "" %}
-  <section class="register-help">
-    <h2>{{ r.help_title }}</h2>
-    {{ r.help_text | markdownify }}
-  </section>
-  {%- endif %}
-  <img src="{% include img-src.html src=r.photo w=1000 %}" alt="{{ r.photo_alt }}">
-</div>
-
-{%- assign p = site.data.pricing %}
+{% assign p = site.data.pricing %}
 <section class="wrap">
-  <details class="letter-box">
-    <summary>{{ p.title }}</summary>
-    <div class="letter prose">
+  <div class="letter-box">
+    <input type="checkbox" id="letter-open" class="letter-toggle" aria-label="{{ p.title | escape }}">
+    <label for="letter-open" class="letter-title">{{ p.title }}</label>
+    <div class="letter-window"><div class="letter prose">
       {{ p.letter_start | markdownify }}
       {%- if p.sessions.size > 0 %}
       <div class="price-scroll">
@@ -52,6 +39,21 @@ redirect_from:
       </div>
       {%- endif %}
       {{ p.letter_end | markdownify }}
-    </div>
-  </details>
+    </div></div>
+    <label for="letter-open" class="letter-more" aria-hidden="true"></label>
+  </div>
 </section>
+
+<div class="wrap register{% if r.help_text and r.help_text != "" %} register-with-help{% endif %}">
+  <div class="register-text">
+    <h1>{{ r.sentence_start }} <a href="{{ r.link_url }}">{{ r.link_text }}</a>{% if r.sentence_end and r.sentence_end != "" %} {{ r.sentence_end }}{% else %}.{% endif %}</h1>
+    <p class="register-note">{{ r.note }}</p>
+  </div>
+  {%- if r.help_text and r.help_text != "" %}
+  <section class="register-help">
+    <h2>{{ r.help_title }}</h2>
+    {{ r.help_text | markdownify }}
+  </section>
+  {%- endif %}
+  <img src="{% include img-src.html src=r.photo w=1000 %}" alt="{{ r.photo_alt }}">
+</div>
