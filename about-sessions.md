@@ -41,7 +41,7 @@ River and Adventure camp is a lot like Ranch and Wild camp. Get to know your cab
 
 There’s so much to do!
 
-## Teen Leadership Camp and Backpacking Trip, ages 13-15
+## Teen Leadership and Backpacking Camp, ages 13-15
 
 For the past 22 years Lost Coast Camp has had our teens go on a 5 day backpack trip with 2 days at camp doing prep. This has been highly successful for these young people, and often they return to be great junior counselors as 16 and 17-year-olds and many come back as counselors afterward.
 
@@ -51,7 +51,7 @@ In 2019, we added new leadership training for our teens to help them become grea
 
 The backpacking trip is 5 days and 4 nights. Our most common backpacking locations are the Lost Coast Trail, the Sinkyone Wilderness, and the Marble Mountains. Prior to your or your camper's arrival to camp, we will inform you of what trail will be hiked, along with the difficulty level. Please be prepared for all difficulty levels, from hiking on the sand to uphill trails and hiking 3-10 miles a day. We recommend and encourage personal conditioning before coming to camp, including getting to know your gear.
 
-## Day Camp Pathfinders (5-7) and Trailblazers (6-8)
+## Pathfinders (5-7) & Trailblazers (6-8) Day Camp
 
 Our action-packed and exciting Pathfinders and Trailblazers Day Camps offer a safe environment for kids ages 5-8. In this 5 day session, campers have Beach Day, River Day, Ranch Day, and a hayride. Led by experienced and friendly staff, these little ones get to experience the beginning magic of Lost Coast Camp.
 

@@ -1,6 +1,7 @@
 # Site settings
 title: Lost Coast Camp
 tagline: since 1997
+description: Lost Coast Camp is a summer camp for kids located in the remote and enchanting Petrolia, CA.
 
 # The live address. The CNAME file must contain the same domain.
 url: "https://lostcoastcamp.org"

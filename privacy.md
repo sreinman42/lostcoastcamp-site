@@ -149,13 +149,13 @@ We have implemented appropriate and reasonable technical and organizational secu
 
 **In Short:** We do not knowingly collect data from or market to children under 18 years of age.
 
-We do not knowingly collect, solicit data from, or market to children under 18 years of age, nor do we knowingly sell such personal information. By using the Services, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at info@lostcoastcamp.org
+We do not knowingly collect, solicit data from, or market to children under 18 years of age, nor do we knowingly sell such personal information. By using the Services, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at support@lostcoastcamp.org
 
 ## 9. WHAT ARE YOUR PRIVACY RIGHTS?
 
 Your privacy rights include the right to know what personal information a business has about you, the right to delete that information, and the right to opt-out of its sale or sharing. You also have the right to correct inaccurate personal information and to limit the use and disclosure of sensitive personal information. These rights are protected by various laws, such as the [California Consumer Privacy Act (CCPA)](https://www.google.com/search?q=California+Consumer+Privacy+Act+%28CCPA%29) in the United States
 
-**Withdrawing your consent:** If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us at Lostcoastcamp.org.
+**Withdrawing your consent:** If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us at support@lostcoastcamp.org.
 
 **Opting out of marketing and promotional communications:** You can unsubscribe from our marketing and promotional communications at any time by clicking on the unsubscribe link in the emails that we send, replying "STOP" or "UNSUBSCRIBE" to the SMS messages that we send. You will then be removed from the marketing lists. However, we may still communicate with you — for example, to send you service-related messages that are necessary for the administration and use of your account, to respond to service requests, or for other non-marketing purposes.
 
@@ -248,7 +248,7 @@ Depending upon the state where you live, you may also have the following rights:
 
 ### How to Exercise Your Rights
 
-To exercise these rights, you can contact us by submitting a [data subject access request](https://app.termly.io/dsar/d135eacf-0fdd-4b2f-bc52-6c974d1feec1), by emailing us at info@lostcoastcamp.org
+To exercise these rights, you can contact us by submitting a [data subject access request](https://app.termly.io/dsar/d135eacf-0fdd-4b2f-bc52-6c974d1feec1), by emailing us at support@lostcoastcamp.org
 
 Under certain US state data protection laws, you can designate an authorized agent to make a request on your behalf. We may deny a request from an authorized agent that does not submit proof that they have been validly authorized to act on your behalf in accordance with applicable laws.
 
@@ -260,11 +260,11 @@ If you submit the request through an authorized agent, we may need to collect ad
 
 ### Appeals
 
-Under certain US state data protection laws, if we decline to take action regarding your request, you may appeal our decision by emailing us at lostcoastcamp.org. We will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If your appeal is denied, you may submit a complaint to your state attorney general.
+Under certain US state data protection laws, if we decline to take action regarding your request, you may appeal our decision by emailing us at support@lostcoastcamp.org. We will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If your appeal is denied, you may submit a complaint to your state attorney general.
 
 ### California "Shine The Light" Law
 
-California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us at Lostcoastcamp.org
+California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us at support@lostcoastcamp.org
 
 ## 12. DO WE MAKE UPDATES TO THIS NOTICE?
 
@@ -274,7 +274,7 @@ We may update this Privacy Notice from time to time. The updated version will be
 
 ## 13. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
 
-If you have questions or comments about this notice, you may email us at Lostcoastcamp@gmail.com or contact us by post at:
+If you have questions or comments about this notice, you may email us at support@lostcoastcamp.org or contact us by post at:
 
 Lost Coast Camp<br>
 P.O. Box 110<br>

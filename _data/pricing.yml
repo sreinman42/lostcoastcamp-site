@@ -38,17 +38,17 @@ tiers:
   - name: Community access
     note: 10% of full cost
 sessions:
-  - name: Ranch and Wild (5 days)
+  - name: Ranch & Wild Camp (5 days)
     prices: [$875, $650, $450, $225, $90]
-  - name: Makers (9 days)
+  - name: Makers Camp (9 days)
     prices: ['$1,575', '$1,170', $810, $405, $162]
-  - name: River and Adventure (8 days)
+  - name: River & Adventure Camp (8 days)
     prices: ['$1,400', '$1,040', $720, $360, $144]
-  - name: Backpack (8 days)
+  - name: Teen Leadership and Backpacking Camp (8 days)
     prices: ['$1,400', '$1,050', $700, $350, $140]
-  - name: Daycamp (5 days)
+  - name: Pathfinders & Trailblazers Day Camp (5 days)
     prices: [$500, $375, $250, $125, $50]
-  - name: JC Training (4 days)
+  - name: Junior Counselor Training Camp (4 days)
     prices: [$400, $300, $200, $100, $40]
 letter_end: |
   This model is built on the belief that our camp community is stronger when everyone has the opportunity to participate. It allows families to support one another while helping us move toward a more financially sustainable future for the camp.
