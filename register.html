@@ -4,16 +4,21 @@ title: Register for Camp Here
 permalink: /register
 redirect_from:
   - /services-5
-application_url: https://lostcoast.campintouch.com/ui/forms/application/camper/App
-photo: /assets/images/register-collage.jpg
-photo_alt: ""
+# Wording: _data/register.yml   Letter and prices: _data/pricing.yml
 ---
-<div class="wrap register">
+{%- assign r = site.data.register -%}
+<div class="wrap register{% if r.help_text and r.help_text != "" %} register-with-help{% endif %}">
   <div class="register-text">
-    <h1>You can follow <a href="{{ page.application_url }}">this link to the application</a> on January 1st, 2027.</h1>
-    <p class="register-note">Remember, camperships are ALWAYS available!</p>
+    <h1>{{ r.sentence_start }} <a href="{{ r.link_url }}">{{ r.link_text }}</a>{% if r.sentence_end and r.sentence_end != "" %} {{ r.sentence_end }}{% else %}.{% endif %}</h1>
+    <p class="register-note">{{ r.note }}</p>
   </div>
-  <img src="{% include img-src.html src=page.photo w=1000 %}" alt="{{ page.photo_alt }}">
+  {%- if r.help_text and r.help_text != "" %}
+  <section class="register-help">
+    <h2>{{ r.help_title }}</h2>
+    {{ r.help_text | markdownify }}
+  </section>
+  {%- endif %}
+  <img src="{% include img-src.html src=r.photo w=1000 %}" alt="{{ r.photo_alt }}">
 </div>
 
 {%- assign p = site.data.pricing %}
@@ -29,7 +34,7 @@ photo_alt: ""
             <tr>
               <th scope="col">{{ p.session_column }}</th>
               {%- for t in p.tiers %}
-              <th scope="col">{{ t }}</th>
+              <th scope="col">{{ t.name }}<span class="tier-note">{{ t.note }}</span></th>
               {%- endfor %}
             </tr>
           </thead>
@@ -38,7 +43,7 @@ photo_alt: ""
             <tr>
               <th scope="row">{{ row.name }}</th>
               {%- for price in row.prices %}
-              <td>{{ price }}</td>
+              <td data-tier="{{ p.tiers[forloop.index0].name }}">{{ price }}</td>
               {%- endfor %}
             </tr>
             {%- endfor %}

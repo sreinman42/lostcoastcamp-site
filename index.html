@@ -1,6 +1,11 @@
 ---
 layout: default
 title: Home
+# While the blog is hidden, its addresses lead here. Remove these when it returns.
+redirect_from:
+  - /blog
+  - /post/register-now
+  - /post/this-summer-of-2026-was-perhaps-our-best-and-smoothest-in-29-years-of-lost-coast-camp-we-practice
 # Josie's message: _data/home_message.yml
 # Session dates and registration date: _data/sessions.yml
 # Banner photos: _data/images.yml
@@ -31,8 +36,10 @@ welcome_tagline: Where strangers become friends, and friendships last forever --
 </div>
 
 <section class="wrap dates">
+  {%- if s.registration_date and s.registration_date != "" %}
   <p class="reg-date">{{ s.registration_date }}</p>
   <p class="reg-label">{{ s.registration_label }}</p>
+  {%- endif %}
 
   <h2>{{ s.overnight_heading }}</h2>
   <table class="dates-table">

@@ -19,6 +19,7 @@ content:
   - name: home-message
     label: Home page — Josie's message
     type: file
+    operations: { delete: false }
     path: _data/home_message.yml
     fields:
       - name: message
@@ -34,6 +35,7 @@ content:
   - name: site-photos
     label: Banner photos
     type: file
+    operations: { delete: false }
     path: _data/images.yml
     fields:
       - { name: banner, label: Top banner (every page), type: image }
@@ -46,6 +48,7 @@ content:
   - name: sessions
     label: Home page — sessions and dates
     type: file
+    operations: { delete: false }
     path: _data/sessions.yml
     fields:
       - name: registration_date
@@ -78,15 +81,37 @@ content:
         label: Camperships line
         type: string
 
+  - name: register
+    label: Register page — link and tier help box
+    type: file
+    operations: { delete: false }
+    path: _data/register.yml
+    fields:
+      - { name: sentence_start, label: Text before the link, type: string }
+      - { name: link_text, label: Link text, type: string }
+      - { name: link_url, label: Link address, type: string }
+      - { name: sentence_end, label: Text after the link, type: string }
+      - { name: note, label: Line under the link, type: string }
+      - { name: help_title, label: Help box title, type: string }
+      - { name: help_text, label: Help box text (the box shows once this is filled in), type: rich-text }
+      - { name: photo, label: Photo, type: image }
+      - { name: photo_alt, label: Photo description (for screen readers), type: string }
+
   - name: pricing
     label: Register page — pricing letter and table
     type: file
+    operations: { delete: false }
     path: _data/pricing.yml
     fields:
       - { name: title, label: Box title, type: string }
       - { name: letter_start, label: Letter (above the table), type: rich-text }
       - { name: session_column, label: Heading for the sessions column, type: string }
-      - { name: tiers, label: Tier names (table columns), type: string, list: true }
+      - name: tiers
+        label: Tiers (table columns)
+        list: true
+        fields:
+          - { name: name, label: Tier name, type: string }
+          - { name: note, label: Small text under the name, type: string }
       - name: sessions
         label: Sessions (table rows)
         list: true
@@ -98,6 +123,7 @@ content:
   - name: staff
     label: Our Staff
     type: file
+    operations: { delete: false }
     path: _data/staff.yml
     list: true
     fields:
@@ -114,6 +140,7 @@ content:
   - name: about-sessions
     label: About Sessions page
     type: file
+    operations: { delete: false }
     path: about-sessions.md
     fields: &page_fields
     - name: title
@@ -137,18 +164,21 @@ content:
   - name: camp-activities
     label: Camp Activities page
     type: file
+    operations: { delete: false }
     path: camp-activities.md
     fields: *page_fields
 
   - name: packing-lists
     label: Packing Lists page
     type: file
+    operations: { delete: false }
     path: packing-lists.md
     fields: *page_fields
 
   - name: teen-packing-list
     label: Teen Leadership packing list page
     type: file
+    operations: { delete: false }
     path: teen-packing-list.md
     fields:
       - name: published
@@ -170,17 +200,19 @@ content:
   - name: faq
     label: FAQs page
     type: file
+    operations: { delete: false }
     path: faq.md
     fields: *page_fields
 
   - name: privacy
     label: Privacy Policies page
     type: file
+    operations: { delete: false }
     path: privacy.md
     fields: *page_fields
 
   - name: posts
-    label: Blog posts
+    label: Blog posts (blog is hidden for now)
     type: collection
     path: _posts
     filename: '{year}-{month}-{day}-{primary}.md'
@@ -195,6 +227,9 @@ content:
       - name: author
         label: Author
         type: string
+      - name: published
+        label: Show this post on the website
+        type: boolean
       - name: date
         label: Date
         type: date
@@ -214,6 +249,7 @@ content:
   - name: contact
     label: Contact details and footer
     type: file
+    operations: { delete: false }
     path: _data/contact.yml
     fields:
       - { name: person, label: Contact person, type: string }

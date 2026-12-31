@@ -28,8 +28,6 @@ Our amazing kitchen staff whips up 3 meals a day of delicious food. Pancake brea
 
 These are an amazing group of young leaders, many who have been at LCC since they were your age. They want to live, work and play on our beautiful home here at Camp.
 
-Our counselors are an amazing group of young leaders who come from all over the country (and the world!) to live, work, and play with us.
-
 ## Frequently Asked Questions from Parents and Guardians
 
 ### HEALTH CARE

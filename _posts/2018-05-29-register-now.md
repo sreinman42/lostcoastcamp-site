@@ -1,6 +1,7 @@
 ---
 title: LCC Sessions and Hours
 author: Josie Brown
+published: false
 date: 2018-05-29
 permalink: /post/register-now
 ---

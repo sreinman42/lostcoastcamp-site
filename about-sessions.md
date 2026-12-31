@@ -43,9 +43,9 @@ There’s so much to do!
 
 ## Teen Leadership Camp and Backpacking Trip, ages 13-15
 
-For the past 22 years Lost Coast Camp has had our teens go on a 5-6 day backpack trip with 2 days at camp doing prep. This has been highly successful for these young people, and often they return to be great junior counselors as 16 and 17-year-olds and many come back as counselors afterward.
+For the past 22 years Lost Coast Camp has had our teens go on a 5 day backpack trip with 2 days at camp doing prep. This has been highly successful for these young people, and often they return to be great junior counselors as 16 and 17-year-olds and many come back as counselors afterward.
 
-In 2019, we added new leadership training for our teens to help them become greater role models and leaders. In the additional days at camp and throughout the 10 days, we will provide training in backpacking and wilderness medicine, positive communication and conflict resolution, public speaking and storytelling, and also planning community service projects for the coming year.
+In 2019, we added new leadership training for our teens to help them become greater role models and leaders. In the additional days at camp and throughout the 8 days, we will provide training in backpacking and wilderness medicine, positive communication and conflict resolution, public speaking and storytelling, and also planning community service projects for the coming year.
 
 **Backpacking trip info:**
 
@@ -53,7 +53,7 @@ The backpacking trip is 5 days and 4 nights. Our most common backpacking locatio
 
 ## Day Camp Pathfinders (5-7) and Trailblazers (6-8)
 
-Our action-packed and exciting Explorers Jr. Day Camp offers a safe environment for kids ages 5-7. In this 5 day session, campers have Beach Day, River Day, Ranch Day, and a hayride. Led by experienced and friendly staff, these little ones get to experience the beginning magic of Lost Coast Camp.
+Our action-packed and exciting Pathfinders and Trailblazers Day Camps offer a safe environment for kids ages 5-8. In this 5 day session, campers have Beach Day, River Day, Ranch Day, and a hayride. Led by experienced and friendly staff, these little ones get to experience the beginning magic of Lost Coast Camp.
 
 *Note: This is a day camp and for families who want to camp out at our local county park or the beach or for those who live in the Valley.*
 

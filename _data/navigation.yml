@@ -15,8 +15,6 @@
       url: /camp-activities
     - label: Packing Lists
       url: /packing-lists
-- label: Blog
-  url: /blog
 - label: Register for Camp Here
   url: /register
   highlight: true
