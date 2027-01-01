@@ -2,7 +2,7 @@
 sentence_start: You can follow
 link_text: this link to the application
 link_url: https://lostcoast.campintouch.com/ui/forms/application/camper/App
-sentence_end: on January 1st, 2027.
+sentence_end: ""
 note: Remember, camperships are ALWAYS available!
 # The box on the left appears once help_text has something in it.
 help_title: How to choose a pricing tier during the application
